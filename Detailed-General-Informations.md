@@ -1,10 +1,7 @@
 # Difference between the DirectoryObserver and FileObserver in recognizing edited files
-**Q:** 
-
-The DirectoryObserver recognized edited files like the FileObserver.
-Whats the difference then?
-
-**A:** 
-
 + The DirectoryObserver is getting triggered only **one time** if a file has changed since the last checkpoint.
 + The FileObserver is getting triggered **every time** a targeted file has changed.
+
+# XXHash
+To hash files we are using the [xxhash](https://github.com/mscdex/node-xxhash) algorythm, because this alorythm is blazing fast.
+For detecting file changes we are not dependent on  cryptographic secure hashing algorythms.
