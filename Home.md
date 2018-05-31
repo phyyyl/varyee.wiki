@@ -1,4 +1,6 @@
-Welcome to the varyee wiki! 
+Welcome to the varyee wiki!
+
+[Back to the root](https://github.com/phyyyl/varyee#readme)
 
 
 # Content
