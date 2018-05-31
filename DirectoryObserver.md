@@ -68,7 +68,7 @@ It is a dictionary (JSON) with a folder structure. The files get a hash to easil
 These numbers are hashes by the [xxhash](https://github.com/mscdex/node-xxhash) algorythm, because this alorythm is blazing fast.
 For detecting file changes we are not dependent on  cryptographic secure hashing algorythms.
 
-# Catching the event and protocols
+# Catching the event
 Every time something changed the event `vary` will be emitted as I said before.
 With it comes the so-called `protocol` in which the differences to the `base` are recorded.
 ### Catching
