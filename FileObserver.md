@@ -43,7 +43,7 @@ flo.check()
 If edits are detected the event `vary` will be emitted.
 
 # Catching the event
-Every time a file has changed it's content the event `vary` will be emitted as I said before.
+**Every time** a file has changed it's content the event `vary` will be emitted as I said before.
 ### Catching
 ```javascript
 flo.on('vary', (file) => {
