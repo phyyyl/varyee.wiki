@@ -1,4 +1,4 @@
-### Difference to the FileObserver in recognizing edited files
+# Difference between the DirectoryObserver and FileObserver in recognizing edited files
 **Q:** 
 
 The DirectoryObserver recognized edited files like the FileObserver.
