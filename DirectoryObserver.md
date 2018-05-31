@@ -26,5 +26,6 @@ if (interval != 0 && !(interval == false)) {
 ```
 ### Implementation
 ```javascript
+const varyee = require('varyee')
 var diro = new varyee.DirectoryObserver('./test')
 ```
