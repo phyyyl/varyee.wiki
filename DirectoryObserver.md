@@ -14,8 +14,8 @@ The second argument is the `interval` for automated checkups.
 ### Interval values and their effects
 + 0           : no automated checkups
 + false       : no automated checkups
-+ integer > 0 : distance between checkups in milliseconds
 + undefined   : checkup every second
++ integer > 0 : distance between checkups in milliseconds
 
 ### Interval interpretation snippet from the constructor
 ```javascript
