@@ -49,7 +49,7 @@ If changes are recogized the event `vary` will be emitted. More about this later
 # Hashtrees
 For the algorythm the directory is represented by a hashtree.
 It is a dictionary (JSON) with a folder structure. The files get a hash to easily compare content status.
-An example of a hashtree
+### An example of a hashtree
 
 ```json
 {
@@ -64,6 +64,10 @@ An example of a hashtree
   'fileE.json': 3289423
 }
 ```
+### XXHash
+These numbers are hashes by the [xxhash](https://github.com/mscdex/node-xxhash) algorythm, because this alorythm is blazing fast.
+For detecting file changes we are not dependent on  cryptographic secure algorythms.
+
 # Catching the event and protocols
 Every time something changed the event `vary` will be emitted as I said before.
 With it comes the so-called `protocol` in which the differences to the `base` are recorded.
