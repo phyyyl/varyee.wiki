@@ -26,5 +26,5 @@ if (interval != 0 && !(interval == false)) {
 ```
 ### Implementation
 ```javascript
-var diro = new varyee.DirectoryObserver()
+var diro = new varyee.DirectoryObserver('./test')
 ```
