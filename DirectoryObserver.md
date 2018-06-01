@@ -29,6 +29,7 @@ if (interval != 0 && !(interval == false)) {
 const varyee = require('varyee')
 var diro = new varyee.DirectoryObserver('./test')
 ```
+The targeted directory is `test`.
 # Check and Checkpoint
 A checkpoint describes the state of a folder at a certain point in time.
 It is used as the basis for all comparisons.
