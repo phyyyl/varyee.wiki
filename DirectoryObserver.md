@@ -76,15 +76,15 @@ diro.on('vary', (changes) => {
   console.log(changes)
 })
 ```
-### Emty output with no changes:
+### Sample output:
 
 ```json
 {
-  addFile: [],
-  addDir: [],
-  delFile: [],
-  delDir: [],
-  edit: [] 
+  addFile: ['fileG.conf', 'folderH/fileX.js'],
+  addDir: ['folderH'],
+  delFile: ['folderY/folderT/fileP.txt', 'fileS.cpp'],
+  delDir: ['folderY/folderK'],
+  edit: ['fileJ.html'] 
 }
 ```
 The affected files/folders (relative path) will be in the associated lists as a string.
