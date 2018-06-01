@@ -35,7 +35,7 @@ It is used as the basis for all comparisons.
 
 The checkpont is created on construction.
 It's saved in the attribut `base`.
-You can manually update you base/checkpoin to show that the current folder state is the default.
+You can manually update you base/checkpoint to show that the current folder state is the default.
 ```javascript
 diro.checkpoint()
 ```
