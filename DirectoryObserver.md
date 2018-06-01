@@ -53,7 +53,7 @@ For the algorythm the directory is represented by a hashtree.
 It is a dictionary (JSON) with a folder structure. The files get a hash to easily compare content status.
 ### An example of a hashtree
 
-```json
+```javascript
 {
   'folderA': {
     'folderB': {
@@ -78,7 +78,7 @@ diro.on('vary', (changes) => {
 ```
 ### Sample output:
 
-```json
+```javascript
 {
   addFile: ['fileG.conf', 'folderH/fileX.js'],
   addDir: ['folderH'],
