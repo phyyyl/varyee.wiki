@@ -85,4 +85,4 @@ diro.on('vary', (changes) => {
   edit: [] 
 }
 ```
-The affected files/folders (relativepath) will be in the associated lists as a string.
+The affected files/folders (relative path) will be in the associated lists as a string.
