@@ -1,7 +1,7 @@
 # DirectoryObserver
 The DirectoryObserver is an object which can observe one defined directory. 
 If there are changes in the directory and it's subdirectories it will emit the event `vary`.
-#### Recogized changes:
+#### Recognized changes:
 + edited files
 + added files
 + deleted files
@@ -35,8 +35,8 @@ The `interval` is undefined.
 A checkpoint describes the state of a folder at a certain point in time.
 It is used as the basis for all comparisons.
 
-The checkpont is created on construction.
-It's saved in the attribut `base`.
+The checkpoint is created on construction.
+It's saved in the attribute `base`.
 You can manually update you base/checkpoint to show that the current folder state is the default.
 ```javascript
 diro.checkpoint()
@@ -44,12 +44,18 @@ diro.checkpoint()
 
 Checks are performed automatically if a suitable interval has been specified in the constructor. You can also perform a Check manually.
 ```javascript
-diro.check()
+diro.check(true) 
+// true is default
 ```
-If changes are recogized the event `vary` will be emitted. More about this later.
+If the parameter is true or undefined and changes are recognized the event `vary` will be emitted. More about this later.
+```javascript
+var changed = diro.check(false) 
+console.log(changed) // true or false
+```
+If the parameter is false and changes are recognized `true` or `false` will be returned.
 
 # Hashtrees
-For the algorythm the directory is represented by a hashtree.
+For the algorithm the directory is represented by a hashtree.
 It is a dictionary (JSON) with a folder structure. The files get a hash to easily compare content status.
 ### An example of a hashtree
 
