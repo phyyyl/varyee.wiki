@@ -41,18 +41,21 @@ You can manually update you base/checkpoint to show that the current folder stat
 ```javascript
 diro.checkpoint()
 ```
-
+You can also directly declare a tree as base.
+```javascript
+diro.checkpoint(anytree)
+```
 Checks are performed automatically if a suitable interval has been specified in the constructor. You can also perform a Check manually.
+If the parameter is true or undefined and changes are recognized the event `vary` will be emitted. More about this later.
 ```javascript
 diro.check(true) 
 // true is default
 ```
-If the parameter is true or undefined and changes are recognized the event `vary` will be emitted. More about this later.
+If the parameter is false and changes are recognized `true` or `false` will be returned.
 ```javascript
 var changed = diro.check(false) 
 console.log(changed) // true or false
 ```
-If the parameter is false and changes are recognized `true` or `false` will be returned.
 
 # Hashtrees
 For the algorithm the directory is represented by a hashtree.
