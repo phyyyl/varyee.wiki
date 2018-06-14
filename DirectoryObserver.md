@@ -98,7 +98,7 @@ diro.on('vary', (changes) => {
 ```
 The affected files/folders (relative path) will be in the associated lists as a string.
 
-### Attributes
+## Attributes
 ```javascript
 diro.dir // directory parameter from construction
 diro.base // base hashtree
