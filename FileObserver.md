@@ -50,3 +50,7 @@ flo.on('vary', (file) => {
   console.log("The file " + file + " has changed it's content")
 })
 ```
+# Attributes
+```javascript
+flo.hashes // json containing observed files and their hashes
+```
