@@ -43,7 +43,7 @@ diro.checkpoint()
 ```
 You can also directly declare a tree as base.
 ```javascript
-diro.checkpoint(anytree)
+diro.checkpoint(hashtree)
 ```
 Checks are performed automatically if a suitable interval has been specified in the constructor. You can also perform a Check manually.
 If the parameter is true or undefined and changes are recognized the event `vary` will be emitted. More about this later.
@@ -97,3 +97,11 @@ diro.on('vary', (changes) => {
 }
 ```
 The affected files/folders (relative path) will be in the associated lists as a string.
+
+### Attributes
+```javascript
+diro.dir // directory parameter from construction
+diro.base // base hashtree
+diro.vary // latest hashtree
+diro.changes // latest protocol
+```
